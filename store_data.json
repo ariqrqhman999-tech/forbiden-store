@@ -1,0 +1,173 @@
+{
+  "apps": [
+    {
+      "id": "app-mf686ri",
+      "slug": "a",
+      "name": "A",
+      "category": "Business",
+      "categorySlug": "business",
+      "shortDescription": "A",
+      "fullDescription": "A",
+      "price": 29.99,
+      "currency": "USD",
+      "currentVersion": "1.0.0",
+      "releaseDate": "2026-08-25T17:00:22.462Z",
+      "developer": "FORBIDEN",
+      "publisher": "FORBIDEN",
+      "iconType": "chart",
+      "iconUrl": "/api/drive/icon/1gNycosr6DU7hoeFbv3ysmCkhjXgMdQfL",
+      "iconSourceType": "google_drive",
+      "iconFileId": "1gNycosr6DU7hoeFbv3ysmCkhjXgMdQfL",
+      "iconFileName": "gdrive_icon_1gNycosr.png",
+      "iconMimeType": "image/png",
+      "iconSize": "—",
+      "platforms": [
+        "Windows"
+      ],
+      "status": "Published",
+      "downloadsCount": 2,
+      "isFeatured": false,
+      "isPopular": false,
+      "isRecentlyAdded": true,
+      "sortOrder": 1,
+      "systemRequirements": {
+        "os": "Windows 10 or later",
+        "memory": "4 GB RAM",
+        "storage": "500 MB"
+      },
+      "features": [],
+      "screenshots": [],
+      "downloadFileName": "A-Setup.exe",
+      "downloadFileSize": "50 MB",
+      "googleDriveFileId": "1FyskeNxP-cBBIq-DTbYEejsDYhv6hAyQ",
+      "guaranteeText": "30-day money-back guarantee",
+      "version": "1.0.0",
+      "googleDriveFile": "1FyskeNxP-cBBIq-DTbYEejsDYhv6hAyQ",
+      "googleDriveFolder": "",
+      "showOnStore": true
+    },
+    {
+      "id": "app-k35xfem",
+      "slug": "g",
+      "name": "g",
+      "category": "Security",
+      "categorySlug": "security",
+      "shortDescription": "g",
+      "fullDescription": "g",
+      "price": 29.99,
+      "currency": "USD",
+      "currentVersion": "1.0.0",
+      "releaseDate": "2026-08-26T05:02:40.910Z",
+      "developer": "FORBIDEN",
+      "publisher": "FORBIDEN",
+      "iconType": "chart",
+      "iconUrl": "/api/drive/icon/1MUrbGNVsx9jrZgliF_Q7fwzRjkp73HW_",
+      "iconSourceType": "google_drive",
+      "iconFileId": "1MUrbGNVsx9jrZgliF_Q7fwzRjkp73HW_",
+      "iconFileName": "gdrive_icon_1MUrbGNV.png",
+      "iconMimeType": "image/png",
+      "iconSize": "—",
+      "platforms": [
+        "Windows"
+      ],
+      "status": "Published",
+      "downloadsCount": 0,
+      "isFeatured": false,
+      "isPopular": false,
+      "isRecentlyAdded": true,
+      "sortOrder": 2,
+      "systemRequirements": {
+        "os": "Windows 10 or later",
+        "memory": "4 GB RAM",
+        "storage": "500 MB"
+      },
+      "features": [],
+      "screenshots": [],
+      "downloadFileName": "g-Setup.exe",
+      "downloadFileSize": "50 MB",
+      "googleDriveFileId": "1FyskeNxP-cBBIq-DTbYEejsDYhv6hAyQ",
+      "guaranteeText": "30-day money-back guarantee"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-business",
+      "name": "Business",
+      "slug": "business",
+      "description": "Enterprise resource management, financial accounting, and revenue tracking software.",
+      "icon": "Briefcase",
+      "appCount": 0,
+      "displayOrder": 1
+    },
+    {
+      "id": "cat-utilities",
+      "name": "Utilities",
+      "slug": "utilities",
+      "description": "High-performance system tuning, automated backups, and file management tools.",
+      "icon": "Wrench",
+      "appCount": 0,
+      "displayOrder": 2
+    },
+    {
+      "id": "cat-development",
+      "name": "Development",
+      "slug": "development",
+      "description": "Developer productivity tools, compilers, API testing utilities, and workflow enhancers.",
+      "icon": "Code",
+      "appCount": 0,
+      "displayOrder": 3
+    },
+    {
+      "id": "cat-security",
+      "name": "Security",
+      "slug": "security",
+      "description": "License generation, cryptographic keys, and local zero-telemetry encryption suites.",
+      "icon": "Shield",
+      "appCount": 0,
+      "displayOrder": 4
+    },
+    {
+      "id": "cat-productivity",
+      "name": "Productivity",
+      "slug": "productivity",
+      "description": "Streamline day-to-day operations with lightweight, lightning-fast desktop applications.",
+      "icon": "Zap",
+      "appCount": 0,
+      "displayOrder": 5
+    },
+    {
+      "id": "cat-creative",
+      "name": "Creative Tools",
+      "slug": "creative-tools",
+      "description": "GPU-accelerated asset pipeline, rendering utilities, and multimedia editors.",
+      "icon": "Palette",
+      "appCount": 0,
+      "displayOrder": 6
+    }
+  ],
+  "downloadLogs": [
+    {
+      "id": "dl-453uj9k",
+      "appId": "app-mf686ri",
+      "appSlug": "a",
+      "version": "1.0.0",
+      "platform": "Windows",
+      "timestamp": "2026-08-25T17:00:27.819Z",
+      "ipHash": "ip-MTI3LjAu",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Sa"
+    },
+    {
+      "id": "dl-yriylq9",
+      "appId": "app-mf686ri",
+      "appSlug": "a",
+      "version": "1.0.0",
+      "platform": "Windows",
+      "timestamp": "2026-08-26T05:00:17.681Z",
+      "ipHash": "ip-MTI3LjAu",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Sa"
+    }
+  ],
+  "supportTickets": [],
+  "discordInviteLink": "https://discord.gg/xKgp54qdq",
+  "updatedAt": "2026-08-26T05:28:16.202Z"
+}
